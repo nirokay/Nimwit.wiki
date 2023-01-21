@@ -4,33 +4,29 @@ Commands are separated into different categories. These are:
 
 ## General Chatting
 
-* hello
-* image
-* echo, echodel
-* truth-o-meter
-* love-o-meter
-* yes-no-maybe
+* [hello](#hello)
+* [image](#image)
+* [echo, echodel](#echo-del)
+* [truth-o-meter](#truth-o-meter)
+* [love-o-meter](#love-o-meter)
+* [yes-no-maybe](#yes-no-maybe)
 
 ## Math-focussed
 
-* roll
-* flip
-* randomword
+* [roll](#roll)
+* [flip](#flip)
+* [randomword](#randomword)
 
 ## Social
 
-* hug
-* pat
-* kiss
-* boop
-* slap
+* [hug, pat, kiss, boop, slap](#hug-pat-kiss-boop-slap)
 
 ## System / Bot
 
-* ping
-* help
-* docs
-* info
+* [ping](#ping)
+* [help](#help)
+* [docs](#docs)
+* [info](#info)
 
 ## Other
 
@@ -50,7 +46,7 @@ The bot greets you back.
 
 This lets you create a meme image, chosen from a template (List of templates: `image list`).
 
-### echo / echodel
+### echo(-del)
 
 Echoes back what you said. `echodel` removes your message after sending its own.
 
@@ -90,7 +86,7 @@ Picks a random word from a collection of words, chooses a random one and returns
 
 ## Social
 
-### hug / pat / kiss / boop / slap
+### hug pat kiss boop slap
 
 All of these commands function the same. They send a random GIF performing the specified action towards a user you pinged.
 
