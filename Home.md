@@ -1,1 +1,4 @@
-Welcome to the Nimwit wiki!
+# Index
+
+* 
+* 
