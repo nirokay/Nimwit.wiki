@@ -1,3 +1,1 @@
-# Index
-
-* [Commands](https://github.com/nirokay/Nimwit/wiki/Commands)
+wiki has been moved to [docs/Wiki.md](https://github.com/nirokay/Nimwit/blob/master/docs/Wiki.md)
